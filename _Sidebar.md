@@ -1,15 +1,15 @@
-#### Overview
+### Overview
 **[[Home]]**
 
 <details>  
-<summary><b>Languages</b></summary>
+<summary><h3> Languages</h3></summary>
 
 - **[[Markup]]**  
 - **[[Python]]**
 
 </details>
 <details>
-<summary><b>Libraries / Frameworks / Tools</b></summary>
+<summary><h3> Libraries / Frameworks / Tools</h3></summary>
 
 - **[[Git]]**
 </details>

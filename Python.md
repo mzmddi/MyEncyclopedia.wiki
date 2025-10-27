@@ -21,10 +21,11 @@ Tags: [DataTypes]
 - Set Types -> `set`, `frozenset`
 - Boolean type -> `bool`
 - Binary types -> `bytes`, `bytearray`, `memoryview`
-- None type -> `None`
+- None type -> `NoneType`
 
 ### Rules for Data Types
-- (1) The Data Type is set when a value is assigned to the variable. When dealing 
+- (1) The Data Type is set when a value is assigned to the variable.
+- (2) Datatypes cannot be assign any value. For example, an `int` cannot accept a floating number whereas a `float` can accept an integer number. To understand if you can assign a value to a specific data type, review the sub section for the specific data type. 
 
 ### Getting the Data Type
 Use the type(), passing the variable in question as a param.
@@ -50,8 +51,35 @@ You can explicitly define the datatype of a variable by treating the value assig
 ``` x = bytearray(5) ```  
 ``` x = memoryview(bytes(5)) ```  
 
+### str
 
+### int
 
+### float
+
+### complex
+
+### list 
+
+### tuple
+
+### range
+
+### dict
+
+### set
+
+### frozenset
+
+### bool
+
+### bytes
+
+### bytearray
+
+### memoryview
+
+### NoneType
 
 
 

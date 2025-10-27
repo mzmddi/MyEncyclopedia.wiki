@@ -35,20 +35,20 @@ print(type(x))
 
 ### Setting the specific Data Type to a variable
 You can explicitly define the datatype of a variable by treating the value assignment of the variable as a constructor of a the datatype class.  
-``` x = str("Hello Word") ```
-``` x = int(20) ```
-``` x = float(20.5)x ```
-``` x = complex(1j) ```
-``` x = list(("apple", "banana", "cherry"))```
-``` x = tuple(("apple", "banana", "cherry"))```
-``` x = range(6)```
-``` x = dict(name="John", age=36)```
-``` x = set(("apple", "banana", "cherry"))```
-``` x = frozenset(("apple", "banana", "cherry"))```
-``` x = bool(5)```
-``` x = bytes(5)```
-``` x = bytearray(5)```
-``` x = memoryview(bytes(5))```
+``` x = str("Hello Word") ```  
+``` x = int(20) ```  
+``` x = float(20.5)x ```  
+``` x = complex(1j) ```  
+``` x = list(("apple", "banana", "cherry")) ```  
+``` x = tuple(("apple", "banana", "cherry")) ```  
+``` x = range(6) ```  
+``` x = dict(name="John", age=36) ```  
+``` x = set(("apple", "banana", "cherry")) ```  
+``` x = frozenset(("apple", "banana", "cherry")) ```  
+``` x = bool(5) ```  
+``` x = bytes(5) ```  
+``` x = bytearray(5) ```  
+``` x = memoryview(bytes(5)) ```  
 
 
 

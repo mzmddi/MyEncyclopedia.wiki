@@ -82,4 +82,6 @@ You can explicitly define the datatype of a variable by treating the value assig
 ### NoneType
 
 
+## Sources
+* [w3schools](https://www.w3schools.com/python/python_datatypes.asp)
 

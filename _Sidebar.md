@@ -15,7 +15,7 @@
 </details>
 
 <details>
-<summary><h3> Theory</h3></summary>
+<summary><h3> SOEN Theory</h3></summary>
 
 
 </details>

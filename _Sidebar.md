@@ -13,3 +13,9 @@
 
 - **[[Git]]**
 </details>
+
+<details>
+<summary><h3 Theory</h3></summary>
+
+
+</details>

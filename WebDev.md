@@ -22,5 +22,6 @@
   // the querySelectorAll() is a method of the DOM
 ```
 
+
 ## SOURCES
 * [mdn](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model)

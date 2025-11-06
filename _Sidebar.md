@@ -17,6 +17,7 @@
 <details>
 <summary><h3> SOEN Theory</h3></summary>
 
+- **[[WebDev]]**
 
 </details>
 

@@ -4,15 +4,15 @@
 <details>  
 <summary><h3> Languages</h3></summary>
 
-- **[[Markup]]**  
-- **[[Python]]**
+**[[Markup]]**  
+**[[Python]]**
 
 </details>
 <details>
 <summary><h3> Libraries / Frameworks / Tools</h3></summary>
 
-- **[[Git]]**
-- **[[Docker]]**
+**[[Git]]**  
+**[[Docker]]**
 </details>
 
 <details>

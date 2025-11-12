@@ -127,6 +127,10 @@ Here's a simple list of components within a docker compose file and a brief expl
 * dockerfile:  
   * This is an additional optional option under build:  
   * In the directory defined in the context option above, if there is no docker file explicitly name "Dockerfile", the docker runner wont be able to find the dockerfile for that image to build that image. So if the dockerfile is named something else, this option can be used to specifically point out which file is the dockerfile. However, if the docker file is named "dockerfile" you don't need this added component.
-
+* depends_on:
+  * This allows the creation + running of the containers in a specified order. 
+  * When defining another service in the depends_on section, you're telling docker to create and run that service before running this service.
+  * Can do linear dependence -> all services depend on another uniquely, so it's one by one.
+  * multi-level parallel dependence -> some services can depend on the same service. So once the first service is running, both lower level service can start running at the same time, if parallel execution is allowed.
 
 

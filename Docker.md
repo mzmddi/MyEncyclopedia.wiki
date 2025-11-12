@@ -107,5 +107,16 @@ Here's a simple list of components within a docker compose file and a brief expl
   * The second structure (called bind volumes) just directly links the original directory/file on the machine to the directory/file in the container. This binds the two which means that the program running inside the container can directly modify the directory/file on the host system. For example, think of a log file. When you shut down the container, you want the log file to exist locally on your machine. Using this binding can show you in real time any modifications in a log file from inside the container to the host's local log files. 
   * The second structure (binding volumes to host) is only useful in development when you need to see updates directly. In production, this is not needed and actually not idea. The general idea is to keep the image isolated from the machine, so binding inside/outside the container is not recommended in production.
   * The container, being itself an environment, has a folder structure (linux). So when the container is running, you can access the files inside the container. This way, you can inspect the volumes if needed.
-
+* network:
+  * Docker Networks are virtual private networks (VLAN), managed by docker. 
+  * Basically the "internet" system of the containers. This is what the containers use to communicate with each other when they're in the same overall container.
+  * What I mean by the same overall container is that you can run all containers on the same machines under the same overall container. This means that everything is next to each other on the same machine. In deployment, this would be basically all of your images running in the same server, which is running multiple containers together. 
+  * When the containers are next to each other (in the same overall container), they can communicate with each other using their service names as hostnames (instead of normal URLs). But only if they're next to each other. 
+  * When they're not next to each other (so each container running in a different server, like frontend with Vercel, backend with azure websites, and database with azure database for example), the server has a hostname and a port which passes whatever request to the container (the container having its own port, normally binded to the servers port by the server itself).
+  * In the docker compose file, having each service be in the same network mean that each one can communicate with each other, being under the same network.
+  * options: 
+    * "bridge" -> Default type. Used for multiple containers under the same docker host (the containers are next to each  other).
+    * "host" -> container shares the host machines network stack. So the ports are directly bound to the host's ports. No isolation.
+    * "overlay" -> One level higher than "bridge". Network of multiple docker hosts. Becomes a network of docker host nodes connected together. This always to have containers talk to each other across different machines, but within a private network managed by docker. (Swarms or distributed systems).
+    * "none" -> Completely disables the network function.
 

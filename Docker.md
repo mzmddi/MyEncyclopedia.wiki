@@ -118,5 +118,15 @@ Here's a simple list of components within a docker compose file and a brief expl
     * "bridge" -> Default type. Used for multiple containers under the same docker host (the containers are next to each  other).
     * "host" -> container shares the host machines network stack. So the ports are directly bound to the host's ports. No isolation.
     * "overlay" -> One level higher than "bridge". Network of multiple docker hosts. Becomes a network of docker host nodes connected together. This always to have containers talk to each other across different machines, but within a private network managed by docker. (Swarms or distributed systems).
-    * "none" -> Completely disables the network function.
+    * "none" -> Completely disables the network function.  
+* build:
+  * The section that defines any building plans for the container.  
+* context:  
+  * Always under build:  
+  * Defines the path to the directory on the host machine where the Dockerfile and source code are.  
+* dockerfile:  
+  * This is an additional optional option under build:  
+  * In the directory defined in the context option above, if there is no docker file explicitly name "Dockerfile", the docker runner wont be able to find the dockerfile for that image to build that image. So if the dockerfile is named something else, this option can be used to specifically point out which file is the dockerfile. However, if the docker file is named "dockerfile" you don't need this added component.
+
+
 

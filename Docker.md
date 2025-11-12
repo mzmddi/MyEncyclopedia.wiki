@@ -98,6 +98,14 @@ Here's a simple list of components within a docker compose file and a brief expl
   * Since docker is basically a closed environment running on a machine, the internal port defined in the program corresponds to the port of the docker container. Think of it as an added level of abstraction whereas without docker, it's just program -> machine, but with docker it is now program (image) -> container -> machine. 
   * This option links or binds the port of your machine (host_port) to the container port (container_port). And so, if needed to access the container from outside (like db access or api requests), the outside port needs to be the machine's (host's) port, then it gets transfered to the container's port, which is what the image uses.
   * Keep in mind that this might be the reason why the port needed to access the program might not be the same port defined in the code (because of the binding).
-
+* volume: 
+  * structure -> <volume_name>:/<container_path>
+  * structure -> <host_path>:<container_path>
+  * Basically volumes are persistent data, outside of containers. So if the container restarts, the data in volumes (because it is by nature, persistent) will not be erased. Think of it as detached data.
+  * Whatever happens to the container, the volume will survive. So if the container exists or gets stopped manually and destroyed, the volume will continue existing and continue containing the data until modified.
+  * The first structure defines a volume (by name) which is linked to a directory. This "type" of volume links an entire  directory to a volume. So when the program modifies something in that directory (database, text file, etc etc), the data will persist beyond the containers life cycle. 
+  * The second structure (called bind volumes) just directly links the original directory/file on the machine to the directory/file in the container. This binds the two which means that the program running inside the container can directly modify the directory/file on the host system. For example, think of a log file. When you shut down the container, you want the log file to exist locally on your machine. Using this binding can show you in real time any modifications in a log file from inside the container to the host's local log files. 
+  * The second structure (binding volumes to host) is only useful in development when you need to see updates directly. In production, this is not needed and actually not idea. The general idea is to keep the image isolated from the machine, so binding inside/outside the container is not recommended in production.
+  * The container, being itself an environment, has a folder structure (linux). So when the container is running, you can access the files inside the container. This way, you can inspect the volumes if needed.
 
 

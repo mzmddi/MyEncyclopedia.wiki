@@ -21,5 +21,7 @@ SubFolder: Libraries/Frameworks/Tools
 
 Here's an example of a docker compose file. This is to illustrate the general structure as an example.   
 ```
-example
+// Example of a Docker Compose File
+
+
 ```

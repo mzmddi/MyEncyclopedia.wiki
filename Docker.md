@@ -24,7 +24,6 @@ Here's an example of a docker compose file. This is to illustrate the general st
 This example shows 3 services: frontend, backend, and database.
 ```
 # Example of a Docker Compose File
-version: "3.9"
 
 services:
 

@@ -13,17 +13,17 @@ SubFolder: Libraries/Frameworks/Tools
 
 
 --- 
+<a name="general"></a>  
 # General  
-<a name="general"></a>
 
+<a name="Docker_File"></a>  
 # Docker File  
-<a name="Docker_File"></a>
 
+<a name="Docker_Compose"></a>  
 # Docker_Compose
-<a name="Docker_Compose"></a>
 
+<a name="Example_of_a_Docker_Compose_File"></a>  
 ## Example of a Docker Compose File
-<a name="Example_of_a_Docker_Compose_File"></a>
 
 Here's an example of a docker compose file. This is to illustrate the general structure as an example.  
 This example shows 3 services: frontend, backend, and database.
@@ -84,9 +84,8 @@ networks:
   <network_name>:
     driver: <"bridge", "overlay", "host", "none">
 ```
-
-## Components of a Docker Compose File  
-<a name="Components_of_a_Docker_Compose_File"></a>  
+<a name="Components_of_a_Docker_Compose_File"></a>   
+## Components of a Docker Compose File   
 Here's a simple list of components within a docker compose file and a brief explanation and/or some notes.  
 * restart: 
   * Basically the configuration option of when and if to restart the container should the container fail and shut  down. 

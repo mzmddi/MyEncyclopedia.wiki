@@ -9,8 +9,10 @@ SubFolder: Libraries/Frameworks/Tools
 * [Docker File](#Docker_File)
 * [Docker Compose](#Docker_Compose)
   * [Example of a Docker Compose File](##Example_of_a_Docker_Compose_File)
-  * [Components of a Docker Compose File](####ComponentsofaDockerComposeFile)
-* [Test link to a tag anchor](#test-achor)
+  * [Components of a Docker Compose File](####ComponentsofaDockerComposeFile)  
+
+
+[Test link to a tag anchor](#test-achor)
 
 --- 
 # General

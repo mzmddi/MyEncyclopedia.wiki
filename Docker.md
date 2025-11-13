@@ -3,22 +3,23 @@ Title: Docker
 SubFolder: Libraries/Frameworks/Tools
 -->
 
-### Table of contents  
+# Table of contents  
 
-* [General](###General)
-* [Docker File](###DockerFile)
-* [Docker Compose](###DockerCompose)
-  * [Example of a Docker Compose File](####ExampleofaDockerComposeFile)
+* [General](#General)
+* [Docker File](#Docker_File)
+* [Docker Compose](#Docker_Compose)
+  * [Example of a Docker Compose File](##Example_of_a_Docker_Compose_File)
   * [Components of a Docker Compose File](####ComponentsofaDockerComposeFile)
+* [Test link to a tag anchor](#test-achor)
 
 --- 
-### General
+# General
 
-### Docker File
+# Docker_File
 
-### Docker Compose
+# Docker_Compose
 
-#### Example of a Docker Compose File
+## Example_of_a_Docker_Compose_File
 
 Here's an example of a docker compose file. This is to illustrate the general structure as an example.  
 This example shows 3 services: frontend, backend, and database.
@@ -126,7 +127,7 @@ Here's a simple list of components within a docker compose file and a brief expl
 * dockerfile:  
   * This is an additional optional option under build:  
   * In the directory defined in the context option above, if there is no docker file explicitly name "Dockerfile", the docker runner wont be able to find the dockerfile for that image to build that image. So if the dockerfile is named something else, this option can be used to specifically point out which file is the dockerfile. However, if the docker file is named "dockerfile" you don't need this added component.
-* depends_on:
+* depends_on: <a name="test-achor"></a>
   * This allows the creation + running of the containers in a specified order. 
   * When defining another service in the depends_on section, you're telling docker to create and run that service before running this service.
   * Can do linear dependence -> all services depend on another uniquely, so it's one by one.

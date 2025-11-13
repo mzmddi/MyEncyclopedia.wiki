@@ -2,7 +2,7 @@
 <!--
 page_title: Python
 Directory: ./Languages/
-Tags: [DataTypes]
+Tags: DataTypes, python
 -->
 
 # Table of Contents

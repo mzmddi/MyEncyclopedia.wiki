@@ -5,28 +5,30 @@ SubFolder: Libraries/Frameworks/Tools
 
 # Table of contents  
 
-* [General](#General)
+* [General](#general)
 * [Docker File](#Docker_File)
 * [Docker Compose](#Docker_Compose)
-  * [Example of a Docker Compose File](##Example_of_a_Docker_Compose_File)
-  * [Components of a Docker Compose File](####ComponentsofaDockerComposeFile)  
+  * [Example of a Docker Compose File](#Example_of_a_Docker_Compose_File)
+  * [Components of a Docker Compose File](#Components_of_a_Docker_Compose_File)  
 
-
-[Test link to a tag anchor](#test-achor)
 
 --- 
-# General
+# General  
+<a name="general"></a>
 
-# Docker_File
+# Docker File  
+<a name="Docker_File"></a>
 
 # Docker_Compose
+<a name="Docker_Compose"></a>
 
-## Example_of_a_Docker_Compose_File
+## Example of a Docker Compose File
+<a name="Example_of_a_Docker_Compose_File"></a>
 
 Here's an example of a docker compose file. This is to illustrate the general structure as an example.  
 This example shows 3 services: frontend, backend, and database.
 ```
-# Example of a Docker Compose File
+## Example of a Docker Compose File
 
 services:
 
@@ -83,7 +85,8 @@ networks:
     driver: <"bridge", "overlay", "host", "none">
 ```
 
-#### Components of a Docker Compose File  
+## Components of a Docker Compose File  
+<a name="Components_of_a_Docker_Compose_File"></a>  
 Here's a simple list of components within a docker compose file and a brief explanation and/or some notes.  
 * restart: 
   * Basically the configuration option of when and if to restart the container should the container fail and shut  down. 
@@ -129,7 +132,7 @@ Here's a simple list of components within a docker compose file and a brief expl
 * dockerfile:  
   * This is an additional optional option under build:  
   * In the directory defined in the context option above, if there is no docker file explicitly name "Dockerfile", the docker runner wont be able to find the dockerfile for that image to build that image. So if the dockerfile is named something else, this option can be used to specifically point out which file is the dockerfile. However, if the docker file is named "dockerfile" you don't need this added component.
-* depends_on: <a name="test-achor"></a>
+* depends_on: 
   * This allows the creation + running of the containers in a specified order. 
   * When defining another service in the depends_on section, you're telling docker to create and run that service before running this service.
   * Can do linear dependence -> all services depend on another uniquely, so it's one by one.

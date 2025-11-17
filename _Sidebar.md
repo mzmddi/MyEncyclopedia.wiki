@@ -6,8 +6,8 @@
 
   &nbsp;&nbsp;&nbsp;&nbsp;**[[Python]]**  
   <details>  
-  <summary>Web Dev</summary>   
- 
+  <summary><h4>Web Dev</h4></summary>   
+
 &nbsp;&nbsp;&nbsp;&nbsp;**[[HTML]]**
  
 &nbsp;&nbsp;&nbsp;&nbsp;**[[CSS]]**

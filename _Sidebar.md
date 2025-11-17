@@ -1,25 +1,40 @@
 ### Overview
-**[[Home]]**
+**[[Home]]**  
 
 <details>  
-<summary><h3>Languages</h3></summary>
+  <summary><h3>Languages</h3></summary>  
 
-**[[Python]]**
+  &nbsp;&nbsp;&nbsp;&nbsp;**[[Python]]**  
+  <details>  
+  <summary>Web Dev</summary>   
+ 
+&nbsp;&nbsp;&nbsp;&nbsp;**[[HTML]]**
+ 
+&nbsp;&nbsp;&nbsp;&nbsp;**[[CSS]]**
 
-</details>
-<details>
-<summary><h3>Libraries/Frameworks/Tools</h3></summary>
+&nbsp;&nbsp;&nbsp;&nbsp;**[[Javascript]]**
+
+  </details>
+</details>    
+
+<details>  
+
+  <summary><h3>Libraries/Frameworks/Tools</h3></summary>  
 
 **[[Docker]]**
-</details>
-
-<details>
-<summary><h3> SOEN Theory</h3></summary>
-
-- **[[WebDev]]**
 
 </details>
 
 <details>
-<summary><h3> Mathematics </h3></summary>
+
+  <summary><h3> SOEN Theory</h3></summary>
+
+  **[[WebDev]]**
+
+</details>
+
+<details>
+
+  <summary><h3> Mathematics </h3></summary>
+
 </details>

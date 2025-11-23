@@ -1,3 +1,9 @@
+<!--
+title: List-of-Tags
+directory: root/HTML/
+tags: html, tags, list-of
+-->
+
 ### Description
 
 This is a simple page containing a list of all the html tags i have seen over the years. Feel free to roam.  

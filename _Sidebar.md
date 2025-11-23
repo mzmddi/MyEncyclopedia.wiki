@@ -5,6 +5,8 @@
   <summary><h3>Languages</h3></summary>  
 
   &nbsp;&nbsp;&nbsp;&nbsp;**[[Python]]**  
+  &nbsp;&nbsp;&nbsp;&nbsp;**[[HTML]]**  
+
   <details>  
   <summary><h4>Web Dev</h4></summary>   
 

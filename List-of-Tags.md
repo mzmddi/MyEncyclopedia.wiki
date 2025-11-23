@@ -10,3 +10,7 @@ This is a simple page containing a list of all the html tags i have seen over th
 The list is organized alphabetically so easier browsing. 
 
 ### List
+
+**!DOCTYPE**
+* Declaration at the beginning of each html document. Needed.  
+`<!DOCTYPE html>`

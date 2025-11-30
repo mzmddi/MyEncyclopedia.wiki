@@ -41,3 +41,12 @@
   <summary><h3> Mathematics </h3></summary>
 
 </details>
+
+<details>
+
+  <summary><h3> Design </h3></summary>
+
+  **[[Color Palettes]]**
+
+</details>
+

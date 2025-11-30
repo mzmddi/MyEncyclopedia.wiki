@@ -46,7 +46,7 @@
 
   <summary><h3> Design </h3></summary>
 
-  **[[Color Palettes]]**
+  &nbsp;&nbsp;&nbsp;&nbsp;**[[Color Palettes]]**
 
 </details>
 

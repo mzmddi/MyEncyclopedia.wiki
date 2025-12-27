@@ -28,4 +28,10 @@ MyEncyclopedia Wiki!
 
   </details>  
 
-</details>
+</details>  
+
+<details>  
+
+<summary>Mathematics</summary>  
+
+</details>  

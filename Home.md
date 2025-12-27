@@ -10,8 +10,22 @@ MyEncyclopedia Wiki!
 
   <summary>Languages</summary>  
 
-  * hello  
+  * **[[Python]]**  
+  * **[[HTML]]**  
+  * **[[CSS]]**  
 
-  </details>
+  </details>  
+
+* <details>  
+
+  <summary>Theory</summary>  
+
+  </details>  
+
+* <details>  
+
+  <summary>Libraries/Framework/Tools</summary>  
+
+  </details>  
 
 </details>

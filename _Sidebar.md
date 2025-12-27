@@ -42,4 +42,4 @@ MyEncyclopedia Wiki!
 
 * **[[Algorithmic Trading by Ernest P. Chan]]**  
 
-<details> 
+</details> 

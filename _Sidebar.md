@@ -35,3 +35,11 @@ MyEncyclopedia Wiki!
 <summary>Mathematics</summary>  
 
 </details>  
+
+<details>  
+
+<summary>Books</summary>  
+
+* **[[Algorithmic Trading by Ernest P. Chan]]**  
+
+<details> 

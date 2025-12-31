@@ -35,3 +35,8 @@ You can use `+` operator to join two strings into one.
 ` s = "hello" + " " + "mister" `
 * Repetition  
 `"ha" * 3   # 'hahaha'`
+* Membership
+Returns True or False, so it serves as a boolean check.  
+Can be used in `if` statements, perchance.  
+`"a" in "cat"     # True`  
+`"dog" in "cat"   # False`  

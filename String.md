@@ -97,10 +97,39 @@ s.encode()
 b.decode()   
 
 ### 4. Formatted String Literals  
+* Variable insertion
 Just a normal string, but adds the ability to inject values in the string with `{}`.  
 `s = f"Hi {your_name}! My name is {my_name}."`   
 If `your_name` and `my_name` have values and exist, when the string is used, python will inject those values in the string.  
-
+* Expression inside braces  
+Just like the bullet point above, instead of variables, you can do mathematical operations inside the brackets.  
+`s = f"5 + 3 is {5 + 3}"`  
+* Formatting  
+The general template for formatted a literal string is the following.  
+` f"{value:[fill][align][width][.precision][type]}" `   
+All `[]` are optionals, but order matters.  
+  -> value: The variable injected into the string.  
+  *Don't forget the `:` directly to the right of the variable*  
+  * fill: Single character used to fill extra space if width is larger than the value.  
+  * align: controls the horizontal alignment of the string with respect with the padding.  
+    * `<`: left-aligned `"22   "`  
+    * `>`: right-aligned (default for numbers) `"   42"`  
+    * `^`: center-aligned `"  42  "`  
+  * width: Minimum amount of characters for the string. If variable is shorter than width specified, the fill is used to pad to reach that minimum width.   
+  * precision: *Don't forget the `.` just before the word, stuck onto it*. Rounds a floating point number to that specified digit length after the decimal.
+  * type: specify how to format the value.
+    * `s` : string  
+    * `d` : decimal number  
+    * `f` : fixed-point float  
+    * `b` : binary  
+    * `x` : hexadecimal  
+    * `o` : octal  
+    * `%` : turns it into a percentage (so basically *100 and adds `%` to the end of the string)  
+* Examples of formatting literal strings  
+` f"{'hi':>5s}"        -> '   hi' `  
+` f"{'hi':<5s}"        -> 'hi   ' `  
+` f"{'hi':<5s}"        -> 'hi   ' `  
+` f"{42:5d}"           -> '   42' `
 
 
 

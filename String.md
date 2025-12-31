@@ -44,5 +44,56 @@ Can be used in `if` statements, perchance.
 
 ### 3. Methods for Strings  
 
-hello
+s.strip()
+s.lstrip()
+s.rstrip()
+
+*Case Handling*  
+s.lower()
+s.upper()
+s.capitalize()
+s.title()
+s.swapcase()
+
+*Splitting / Joining*  
+s.split()
+s.rsplit()
+s.splitlines()
+s.join()
+
+*Searching / Finding*   
+s.startswith(prefix)
+s.endswith(suffix)
+s.find(sub)
+s.rfind(sub)
+s.index(sub)  
+s.rindex(sub)      
+s.count(sub)
+s.partition()     
+s.rpartition()    
+
+*Validation / Checks*  
+s.isdigit()
+s.isalpha()
+s.isalnum()
+s.isspace()
+s.isupper()
+s.islower()
+s.isnumeric()
+s.isdecimal()
+s.isidentifier()     
+
+*Replacement / Formatting*  
+s.replace(old, new)
+s.center(width)
+s.ljust(width)
+s.rjust(width)
+s.zfill(width)
+s.expandtabs(tabsize=8)
+
+*Encoding / Decoding*  
+s.encode()          
+b.decode()  
+
+
 

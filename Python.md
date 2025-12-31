@@ -1,6 +1,6 @@
 <!--
 title=Python
-parent=Language
+parent=root/SOEN/Language
 parentID=
 depth=2
 pageID=

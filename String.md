@@ -10,7 +10,7 @@ pageID=6d87a5d9167905aafb085af43e122abab91f80fb4cbb7f464eca2711aefd47a5
 
 (1) - [Core Concepts](#1-core-concepts)  
 (2) - [Common Operations](#2-common-operations)  
-(3) - [Methods for Strings](#3-methods-for-strings) 
+(3) - [Methods for Strings](#3-methods-for-strings)  
 (4) - [Formatted String Literals](#4-formatted-string-literals)
 
 --- 
@@ -97,7 +97,10 @@ s.encode()
 b.decode()   
 
 ### 4. Formatted String Literals  
+Just a normal string, but adds the ability to inject values in the string with `{}`.  
+`s = f"Hi {your_name}! My name is {my_name}."`   
+If `your_name` and `my_name` have values and exist, when the string is used, python will inject those values in the string.  
 
-hello  
+
 
 

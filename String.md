@@ -14,7 +14,22 @@ pageID=6d87a5d9167905aafb085af43e122abab91f80fb4cbb7f464eca2711aefd47a5
 --- 
 
 ### 1. Core Concepts  
-
-
+* Sequence of characters  
+Since they are a sequence, we can use sequencing operations on strings like any other sequences. *(indexing, slicing, looping, len(), etc...)*  
+* Creating a string  
+```  
+s1 = "double quotes can be used"  
+s2 = 'single quotes can be used'
+s3 = """  
+When 3 quotes are used in each side of the string (start, end), then
+the string can take up more than one line within the string itself, like this
+example showcasing it at this moment. Anything in between two 3-quote marks will be a string, even if it spans over multiple lines. The new line characters are preserved in the string.
+"""  
+```
+* Immutable  
+Meaning that you cannot change components of the string. You have to change the entire string and reassign it to the same variable. If given a string `s="Hello"`, you cannot do `s[1] = "q"` to change the `"e"` at `index 1` to a `"q"`. It would return a `TypeError` since doing `s[index]` is a property of mutable objects only. In order to do an operation such as the example with `"q"`, you would need to reconstruct the string, which would look something like `s = "H" + "q" + s[2:]`, or `s = s[:1] + "q" + s[2:]`.
 
 ### 2. Common Operations  
+* Concatenation
+You can use `+` operator to join two strings into one.  
+` s = "hello" + " " + "mister" `

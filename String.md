@@ -33,3 +33,5 @@ Meaning that you cannot change components of the string. You have to change the 
 * Concatenation
 You can use `+` operator to join two strings into one.  
 ` s = "hello" + " " + "mister" `
+* Repetition  
+`"ha" * 3   # 'hahaha'`

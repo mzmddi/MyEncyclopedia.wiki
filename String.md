@@ -11,6 +11,7 @@ pageID=6d87a5d9167905aafb085af43e122abab91f80fb4cbb7f464eca2711aefd47a5
 (1) - [Core Concepts](#1-core-concepts)  
 (2) - [Common Operations](#2-common-operations)  
 (3) - [Methods for Strings](#3-methods-for-strings) 
+(4) - [Formatted String Literals](#4-formatted-string-literals)
 
 --- 
 
@@ -93,7 +94,10 @@ s.expandtabs(tabsize=8)
 
 *Encoding / Decoding*  
 s.encode()          
-b.decode()  
+b.decode()   
 
+### 4. Formatted String Literals  
+
+hello  
 
 

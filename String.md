@@ -10,7 +10,7 @@ pageID=6d87a5d9167905aafb085af43e122abab91f80fb4cbb7f464eca2711aefd47a5
 
 (1) - [Core Concepts](#1-core-concepts)  
 (2) - [Common Operations](#2-common-operations)  
-(3) - [Important/Common Methods for Strings](#3-important-common-methods-for-strings)
+(3) - [Important/Common Methods for Strings](#3-important-common-methods-for-strings) 
 
 --- 
 
@@ -43,5 +43,6 @@ Can be used in `if` statements, perchance.
 `"dog" in "cat"   # False`  
 
 ### 3. Important/Common Methods for Strings  
+
 hello
 

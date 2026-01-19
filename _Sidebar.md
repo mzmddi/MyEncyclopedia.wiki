@@ -10,9 +10,7 @@ MyEncyclopedia Wiki!
 
   <summary>Languages</summary>  
 
-  * **[[Python]]**  
-  * **[[HTML]]**  
-  * **[[CSS]]**  
+  * **[[Python]]**   
 
   </details>  
 

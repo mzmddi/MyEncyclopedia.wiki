@@ -24,6 +24,8 @@ MyEncyclopedia Wiki!
 
   <summary>Libraries/Framework/Tools</summary>  
 
+  * **[[Numpy]]**  
+
   </details>  
 
 </details>  

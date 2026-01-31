@@ -12,3 +12,175 @@ Greek Letters: Use $\vec{\pi}$ or $\vec{\Gamma}$
 ## Introduction  
 Numpy is a python package that provides ndarray objects and methods for very fast numerical operations. 
 
+## Installing  
+Numpy is not part of the Python standard library. So you need to install it and import it in code.   
+``` 
+pip3 install numpy  
+```   
+``` # in code  
+import numpy as np  
+```
+
+## Creating an ndarray  
+
+` ndarray ` from numpy is a type. Allows the user to create an N-Dimensional array.  
+
+( 0 )  **Using the General Class Definition of Ndarray.**  
+The ndarray class is defined as follows.  
+` class numpy.ndarray(shape, dtype=float, buffer=None, offset=0, strides=None, order=None) `  
+* shape => tuple of ints. Shape of created array.  
+* dtype=float => data-type, optional parameter, default is np.float64.  
+* buffer=None => object exposing buffer interface, optional, default is None. Used to fill the array with data.  
+* offset=0 => int, optional, default value is 0. Offset of array data in buffer.
+* strides=None => tuple of ints, optional, default is None. Strides of data in memory.  
+* order=None => {‘C’, ‘F’}, optional, default is None. Row-major (C-style) or column-major (Fortran-style) order.  
+ 
+Examples: 
+```  
+np.ndarray(shape=(2,2), dtype=float, order='F')
+array([[0.0e+000, 0.0e+000], # random
+       [     nan, 2.5e-323]])
+```  
+```  
+np.ndarray((2,), buffer=np.array([1,2,3]),
+           offset=np.int_().itemsize,
+           dtype=int) # offset = 1*itemsize, i.e. skip first element  
+```   
+
+( 1 )  **From a ` list ` object.**  
+` x = [1, 2, 3] `  
+` nd_array = np.array(x) `  
+Note that this isnt transforming the variable ` x ` to an ndarray type, but rather creating a new variable ` m ` of type ndarray and initializing the elements of that array with the elements of ` x ` .   
+
+( 2 )  **Directly specifying values.**  
+` x = np.array([[1,2,3],[4,5,6]], np.int32) `  
+Note that this creates a 2D array because there's a nested list.    
+Note that np.int32 is a parameter specifying what datatype each element will be.  
+
+## Properties of Ndarrays.  
+
+* Mutable => You can modify the ndarray object without having to create a copy. Elements can be directly modified.  
+```  
+ x = np.array([0, 0, 0])
+ x += 5
+ # This would do the operation += on all elements of x since x is mutable. 
+```   
+Think of the contrary example to understand this. Strings are immutable in Python. So you cannot have the following example:  
+```  
+ x = "Hello" 
+ x[1] = "i"
+ print(x) # hillo
+```  
+The above example will not be possible and will throw an error since a String cannot be mutated like that. The process of changing a single element is more complicated and involves creating copies.  
+```  
+ x = "Hello"  
+ new_word = x[:1] + "i" + x[2:]
+ print(new_word) # Hillo 
+```  
+In the above example, in order to modify the contents of the String, you would need to create a new String objects and extract what you want to keep, and do any modifications in the creation of the String object.  
+
+* Variables are connected, not copied.  
+This is somewhat confusing and this section might not explain completely. However, just note that ndarray are connected if done the right way. Here is an example: 
+``` 
+ x = np.array([0, 0, 0])
+ y = x
+ x += 5
+ print(y)
+ # [5 5 5] 
+```  
+In the example above, creating a variable y and instantiating it to x means that y is connected to x, not just a detached copy of x. Following down, when changing values in x, values in y are changed as well since y is pointing to x, not just a copied individual object.  
+
+## Fields of Ndarrays  
+
+For the context of this section, consider ` x = np.array([[2, 4, 6], [5, 3, 1]]) `   
+
+( 0 ) => ` len(x) `  
+Length of the first dimension of the ndarray.  
+
+( 1 ) => ` x.ndim `  
+Returns an int for the number of array dimensions.  
+
+( 2 ) => ` x.shape `  
+Returns the shape of the ndarray.  
+Would be a tuple of format ` (D1, D2, ..., Dn) `  
+Our example would return ` (2,3) ` for 2 rows and 3 columns.  
+
+( 3 ) => ` x.dtype `  
+Returns the data type of the elements for the ndarray.  
+For our example, it would return ` int64 ` since we used int64 to create the ndarray.  
+
+( 4 ) => ` x.T `  
+This views the ndarray in the transposed way. Still an ndarray type.  
+Recall that transposed array is the following:  
+```  
+ if x.shape returns (2,3) which means 2 rows and 3 columns,  
+ then (x.T).shape would return (3,2) which means 3 rows and 2 columns.  
+ The transpose view switches the order from i,j to j,i. so Xij = (Xji).T  
+```  
+
+( 5 ) => ` x.data `  
+Returns a buffer type object that points to the start of the array's data.  
+
+( 6 ) => ` x.flags `  
+Returns a dict.  
+How this array is stored in memory and what you’re allowed to do with it.  
+For our given example, we would have:   
+```  
+ print(x.flags)
+  C_CONTIGUOUS : True
+  F_CONTIGUOUS : False
+  OWNDATA : True
+  WRITEABLE : True
+  ALIGNED : True
+  WRITEBACKIFCOPY : False  
+```  
+* C_CONTIGUOUS : True  
+The array is stored in C-order (row-major) memory layout.  
+This means rows are stored one after the other in memory.  
+It’s the default in NumPy and generally the fastest for most NumPy operations.  
+
+* F_CONTIGUOUS : False  
+The array is not stored in Fortran-order (column-major).  
+In Fortran order, columns are stored contiguously instead of rows.  
+If this were True, columns like [2,5], [4,3], [6,1] would be stored together.  
+
+* OWNDATA : True  
+The array owns its own memory.  
+It’s not just a view or slice of another array.  
+If you had done something like y = x[:, :2], y.OWNDATA would likely be False.  
+
+* WRITEABLE : True  
+You are allowed to modify the contents of the array.  
+
+* ALIGNED : True  
+The data is properly aligned in memory for the hardware.  
+This matters for performance and low-level operations.  
+Almost all normally-created NumPy arrays are aligned.  
+
+* WRITEBACKIFCOPY : False  
+This is a more advanced/internal flag.  
+It means NumPy does not need to write changes back to another array when this one is deleted.  
+This becomes True in rare cases where NumPy creates a temporary copy that should sync back to an original array.  
+
+( 7 ) => ` x.size `  
+Returns an int for the size of the array.  
+
+( 8 ) => ` x.itemsize `  
+Returns an int for the length of one array element in bytes.  
+
+( 9 ) => ` x.nbytes `  
+Returns an int for the total bytes consumed by the elements of the array.  
+
+( 10 ) => 
+
+
+
+## Methods of Ndarrays  
+
+
+
+## Sources
+
+* https://numpy.org/doc/stable/reference/generated/numpy.ndarray.html#numpy.ndarray 
+
+

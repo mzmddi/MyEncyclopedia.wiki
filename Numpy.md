@@ -11,6 +11,9 @@ Greek Letters: Use $\vec{\pi}$ or $\vec{\Gamma}$
 
 ## Table of Contents  
 
+* [Introduction](#introduction)  
+* [Installing](#installing)  
+
 
 
 

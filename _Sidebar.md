@@ -22,7 +22,7 @@ MyEncyclopedia Wiki!
 
 * <details>  
 
-  <summary>Libraries/Framework/Tools</summary>  
+  <summary>Libraries/Frameworks/Tools</summary>  
 
   * **[[Numpy]]**  
 

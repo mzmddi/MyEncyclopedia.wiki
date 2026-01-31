@@ -1,12 +1,17 @@
+<!--- 
 Notes  
 
 Single Letter Vector: Use $\vec{v}$  
 
 Multiple Letter Vector: Use $\overrightarrow{AB}$  
 
-Greek Letters: Use $\vec{\pi}$ or $\vec{\Gamma}$  
+Greek Letters: Use $\vec{\pi}$ or $\vec{\Gamma}$ 
+
+-->  
 
 ## Table of Contents  
+
+
 
 
 ## Introduction  
@@ -178,8 +183,80 @@ This is related to the shape where the stride would be dependent on the shape an
 
 ## Methods of Ndarrays  
 
-( 0 ) => ` x.all() `  
-Returns.  
+( 0 ) => ` x.all([axis, out, keepdims, where]) `  
+Returns True if all elements evaluate to True.  
+
+( 1 ) => ` x.any([axis, out, keepdims, where]) `  
+Returns True if any of the elements evaluate to True.  
+
+( 2 ) => ` x.argmax([axis, out, keepdims]) `  
+Return indices of the maximum values along the given axis.  
+
+( 3 ) => ` x.argmin([axis, out, keepdims]) ` 
+Return indices of the minimum values along the given axis.  
+
+( 4 ) => ` x.argpartition(kth[, axis, kind, order]) `  
+Returns the indices that would partition this array.  
+
+( 5 ) => ` x.argsort([axis, kind, order, stable]) `  
+Returns the indices that would sort this array.  
+
+( 6 ) => ` x.astype(dtype[, order, casting, subok, copy]) `  
+Copy of the array, cast to a specified type.  
+
+( 7 ) => ` x.clip([min, max, out]) `  
+Return an array whose values are limited to [min, max].  
+
+( 8 ) => ` x.compress(condition[, axis, out]) `  
+Return selected slices of this array along given axis.  
+
+( 9 ) => ` x.conj() `  
+Complex-conjugate all elements.  
+
+( 10 ) => ` x.conjugate() `  
+Return the complex conjugate, element-wise.  
+
+( 11 ) => ` x.copy([order]) `  
+Return a copy of the array.  
+
+( 12 ) => ` x.cumprod([axis, dtype, out]) `  
+Return the cumulative product of the elements along the given axis.  
+
+( 13 ) => ` x.cumsum([axis, dtype, out]) `  
+Return the cumulative sum of the elements along the given axis.  
+
+( 14 ) => ` x.diagonal([offset, axis1, axis2]) `  
+Return specified diagonals.  
+
+( 15 ) => ` x.dump(file) `  
+Dump a pickle of the array to the specified file.  
+
+( 16 ) => ` x.fill(value) `  
+Fill the array with a scalar value.  
+
+( 17 ) => ` x.flatten([order]) `  
+Return a copy of the array collapsed into one dimension.  
+
+( 18 ) => ` x.getfield(dtype[, offset]) `  
+Returns a field of the given array as a certain type.  
+
+( 19 ) => ` x.item(*args) `  
+Copy an element of an array to a standard Python scalar and return it.  
+
+( 20 ) => ` x.max([axis, out, keepdims, initial, where]) `  
+Return the maximum along a given axis.  
+
+( 21 ) => ` x.min([axis, out, keepdims, initial, where]) `  
+Return the minimum along a given axis.  
+
+( 22 ) => ` x.nonzero() `  
+Return the indices of the elements that are non-zero.  
+
+( 23 ) => ` x.prod([axis, dtype, out, keepdims, initial, ...]) `   
+Return the product of the array elements over the given axis.  
+
+( 24 ) => ` x.reshape() `  
+Returns an array containing the same data with a new shape.  
 
 ## Sources
 

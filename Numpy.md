@@ -13,6 +13,7 @@ Greek Letters: Use $\vec{\pi}$ or $\vec{\Gamma}$
 
 * [Introduction](#introduction)  
 * [Installing](#installing)  
+* [Creating an ndarray](#creating-an-ndarray)    
 
 
 

@@ -171,13 +171,15 @@ Returns an int for the length of one array element in bytes.
 ( 9 ) => ` x.nbytes `  
 Returns an int for the total bytes consumed by the elements of the array.  
 
-( 10 ) => 
-
-
+( 10 ) => ` x.strides `  
+Returns a tuple of ints for the bytes representing a step in each dimension when traversing an array.  
+This means that something like (32, 8) translates to "one step when going row to row moves 32 bytes in the array, and one step when going column to column moves 8 bytes in the array".  
+This is related to the shape where the stride would be dependent on the shape and the size in bytes of each element.  
 
 ## Methods of Ndarrays  
 
-
+( 0 ) => ` x.all() `  
+Returns.  
 
 ## Sources
 

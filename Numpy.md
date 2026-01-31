@@ -16,7 +16,8 @@ Greek Letters: Use $\vec{\pi}$ or $\vec{\Gamma}$
 * [Creating an ndarray](#creating-an-ndarray) 
 * [Properties of Ndarrays](#properties-of-ndarrays)
 * [Fields of Ndarrays](#fields-of-ndarrays) 
-* [Methods of Ndarrays](#methods-of-ndarrays)
+* [Methods of Ndarrays](#methods-of-ndarrays)  
+* [Sources](#sources)  
 
 ## Introduction  
 Numpy is a python package that provides ndarray objects and methods for very fast numerical operations. 

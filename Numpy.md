@@ -19,6 +19,7 @@ Greek Letters: Use $\vec{\pi}$ or $\vec{\Gamma}$
   * [Fields of Ndarrays](#fields-of-ndarrays) 
   * [Methods of Ndarrays](#methods-of-ndarrays)  
 * [numpy.linspace](#numpylinspace)   
+* [example](#-vs--in-numpy)
 * [Sources](#sources)  
 
 # Introduction  
@@ -282,9 +283,24 @@ Returns a 1-D array of shape (1,) with evenly distributed values specified in th
 * axis: int => The axis in the result to store the samples. Relevant only if start or stop are array-like. By default (0), the samples will be along a new axis inserted at the beginning. Use -1 to get an axis at the end.  
 * device: str => The device on which to place the created array. Default: None. For Array-API interoperability only, so must be "cpu" if passed.  
 
+Here are a few examples:  
+```  
+ np.linspace(2.0, 3.0, num=5)  
+ # array([2.  , 2.25, 2.5 , 2.75, 3.  ])  
+  
+ np.linspace(2.0, 3.0, num=5, endpoint=False)  
+ array([2. ,  2.2,  2.4,  2.6,  2.8])  
+```
+
+# @ vs * in numpy  
+
+In numpy
+
 
 ## Sources
 
-* https://numpy.org/doc/stable/reference/generated/numpy.ndarray.html#numpy.ndarray 
+* https://numpy.org/doc/stable/reference/generated/numpy.ndarray.html#numpy.ndarray  
+* https://numpy.org/doc/stable/reference/generated/numpy.linspace.html  
+
 
 

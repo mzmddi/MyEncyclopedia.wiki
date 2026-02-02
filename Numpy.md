@@ -13,12 +13,12 @@ Greek Letters: Use $\vec{\pi}$ or $\vec{\Gamma}$
 
 * [Introduction](#introduction)  
 * [Installing](#installing)  
-* [numpy.ndarray](#numpy.ndarray)  
+* [numpy.ndarray](#numpyndarray)  
   * [Creating an ndarray](#creating-an-ndarray) 
   * [Properties of Ndarrays](#properties-of-ndarrays)
   * [Fields of Ndarrays](#fields-of-ndarrays) 
   * [Methods of Ndarrays](#methods-of-ndarrays)  
-* [numpy.linspace](#numpy.linspace)   
+* [numpy.linspace](#numpylinspace)   
 * [Sources](#sources)  
 
 # Introduction  

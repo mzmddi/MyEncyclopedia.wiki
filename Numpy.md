@@ -271,6 +271,16 @@ Returns an array containing the same data with a new shape.
 
 ` numpy.linspace(start, stop, num=50, endpoint=True, retstep=False, dtype=None, axis=0, *, device=None) ` 
 
+Returns a 1-D array of shape (1,) with evenly distributed values specified in the parameters passed.  
+
+* start => Minimum value of the values. The start of the sequence. 
+* stop => The maximum value of the values. The end of the sequence.
+* num: int => The number of elements. This is not the step between values, but rather the total of elements in the returned object. The default is 50, so not specifying this parameter will return an array of shape (1,50). 
+* endpoint: bool => If True, stop is the last sample. Otherwise, it is not included. Default is True.  
+* retstep: bool => If True, return (samples, step), where step is the spacing between samples.  
+* dtype: dtype => The type of the output array. If dtype is not given, the data type is inferred from start and stop. The inferred dtype will never be an integer; float is chosen even if the arguments would produce an array of integers.  
+* axis: int => The axis in the result to store the samples. Relevant only if start or stop are array-like. By default (0), the samples will be along a new axis inserted at the beginning. Use -1 to get an axis at the end.  
+* device: str => The device on which to place the created array. Default: None. For Array-API interoperability only, so must be "cpu" if passed.  
 
 
 ## Sources

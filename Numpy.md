@@ -19,7 +19,7 @@ Greek Letters: Use $\vec{\pi}$ or $\vec{\Gamma}$
   * [Fields of Ndarrays](#fields-of-ndarrays) 
   * [Methods of Ndarrays](#methods-of-ndarrays)  
 * [numpy.linspace](#numpylinspace)   
-* [example](#-vs--in-numpy)
+* [@ vs * in numpy](#-vs--in-numpy)
 * [Sources](#sources)  
 
 # Introduction  

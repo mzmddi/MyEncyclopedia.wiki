@@ -9,20 +9,22 @@ Greek Letters: Use $\vec{\pi}$ or $\vec{\Gamma}$
 
 -->  
 
-## Table of Contents  
+# Table of Contents  
 
 * [Introduction](#introduction)  
 * [Installing](#installing)  
-* [Creating an ndarray](#creating-an-ndarray) 
-* [Properties of Ndarrays](#properties-of-ndarrays)
-* [Fields of Ndarrays](#fields-of-ndarrays) 
-* [Methods of Ndarrays](#methods-of-ndarrays)  
+* [numpy.ndarray](#numpy.ndarray)  
+  * [Creating an ndarray](#creating-an-ndarray) 
+  * [Properties of Ndarrays](#properties-of-ndarrays)
+  * [Fields of Ndarrays](#fields-of-ndarrays) 
+  * [Methods of Ndarrays](#methods-of-ndarrays)  
+* [numpy.linspace](#numpy.linspace)   
 * [Sources](#sources)  
 
-## Introduction  
+# Introduction  
 Numpy is a python package that provides ndarray objects and methods for very fast numerical operations. 
 
-## Installing  
+# Installing  
 Numpy is not part of the Python standard library. So you need to install it and import it in code.   
 ``` 
 pip3 install numpy  
@@ -30,13 +32,8 @@ pip3 install numpy
 ``` # in code  
 import numpy as np  
 ```
+# numpy.ndarray
 
-## Creating an ndarray  
-
-` ndarray ` from numpy is a type. Allows the user to create an N-Dimensional array.  
-
-( 0 )  **Using the General Class Definition of Ndarray.**  
-The ndarray class is defined as follows.  
 ` class numpy.ndarray(shape, dtype=float, buffer=None, offset=0, strides=None, order=None) `  
 * shape => tuple of ints. Shape of created array.  
 * dtype=float => data-type, optional parameter, default is np.float64.  
@@ -44,6 +41,13 @@ The ndarray class is defined as follows.
 * offset=0 => int, optional, default value is 0. Offset of array data in buffer.
 * strides=None => tuple of ints, optional, default is None. Strides of data in memory.  
 * order=None => {‘C’, ‘F’}, optional, default is None. Row-major (C-style) or column-major (Fortran-style) order.  
+
+## Creating an ndarray  
+
+` ndarray ` from numpy is a type. Allows the user to create an N-Dimensional array.  
+
+( 0 )  **Using the General Class Definition of Ndarray.**  
+The ndarray class is defined as follows.  
  
 Examples: 
 ```  
@@ -262,6 +266,12 @@ Return the product of the array elements over the given axis.
 
 ( 24 ) => ` x.reshape() `  
 Returns an array containing the same data with a new shape.  
+
+# numpy.linspace  
+
+` numpy.linspace(start, stop, num=50, endpoint=True, retstep=False, dtype=None, axis=0, *, device=None) ` 
+
+
 
 ## Sources
 

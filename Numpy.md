@@ -294,8 +294,50 @@ Here are a few examples:
 
 # @ vs * in numpy  
 
-In numpy
+Let X and w be 2 arrays. Then ` X @ w ` and ` X * w ` have two different meaning and are not two ways of writing the same thing. 
 
+* ` X @ w `  => Matrix/vector multiplication  
+This is linear algebra. This operation will follow the rules of matrix/vector multiplication as well as limitations and restrictions. It is not a one to one concept as normal scalar multiplication, so you should not have that expectation.  
+Please see the linear algebra section to understand more about matrix/vector multiplication.  
+
+* ` X * w ` => Element-wise multiplication  
+This is somewhat closer to scalar multiplication in theory. Each element is multiplied with its corresponding element in the second array/matrix.  
+Here are a few examples:  
+```  
+ X = np.array([1, 2, 3])  
+ w = np.array([10, 20, 30])  
+ y = X * w  
+ print(y)  
+ # [10 40 90]  
+
+ X = np.array([[1, 2], [3, 4]])  
+ y = X * 10  
+ print(y)  
+ # [[10 20] [30 40]]  
+
+ X = np.array([[1, 2], [3, 4]])  
+ w = np.array([10, 100])  
+ y = X * w  
+ print(y)  
+ # [[10 200] [30 400]]  
+```  
+This is also called broadcasting. Broadcasting is NumPy’s rule system for how arrays of different shapes are automatically expanded so element-wise operations can happen without copying data.  
+Core rules of broadcasting when doing ` A op B `, where ` op={ *, +, -, /} `:  
+(1) NumPy compares shapes from right to left.  
+(2) Two dimensions are compatible if they are equal, or one of them is 1.  
+(3) If compatible, the dimension of size 1 is stretched (broadcast).  
+
+# numpy.meshgrid  
+
+NOT YET STARTED  
+
+# numpy.arange  
+
+NOT YET STARTED
+
+# numpy.eye  
+
+NOT YET STARTED  
 
 ## Sources
 

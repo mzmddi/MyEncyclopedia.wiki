@@ -69,6 +69,10 @@ Where $c_{i,j}$ represents the element at position $i,j$ in the matrix C. As you
 
 Another way you can think about matrix-matrix multiplication is if you think about it as a dot product between the row i of the first matrix and the column j of the second matrix. Here's a visual example:  
 
+![IMG_B7279F3A2DCF-1](https://github.com/user-attachments/assets/42ee9e8f-015c-4596-b01e-2205f8e698e8)  
+
+The matrix created as a result of the matrix-matrix multiplication will always have a predictable shape: Same number of rows as the first matrix, and same number of columns as the second matrix. So in our example, since the shape of A and B are ($M,N$) and ($N,P$), C will be of shape ($M,P$).
+
 
 
 

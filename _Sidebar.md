@@ -34,6 +34,8 @@ MyEncyclopedia Wiki!
 
 <summary>Mathematics</summary>  
 
+  * **[[Linear Algebra]]**
+
 </details>  
 
 </details>

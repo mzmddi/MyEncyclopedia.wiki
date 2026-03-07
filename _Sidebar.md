@@ -11,6 +11,7 @@ MyEncyclopedia Wiki!
   <summary>Languages</summary>  
 
   * **[[Python]]**   
+  * **[[C++]]**   
 
   </details>  
 
